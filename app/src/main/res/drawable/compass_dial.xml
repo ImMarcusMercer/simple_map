@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp" android:height="512dp" android:viewportWidth="512" android:viewportHeight="512">
+    <!-- Outer ring -->
+    <path android:fillColor="#1F2937" android:pathData="M256,16a240,240 0 1,0 0,480a240,240 0 1,0 0,-480z"/>
+    <path android:fillColor="#111827" android:pathData="M256,48a208,208 0 1,0 0,416a208,208 0 1,0 0,-416z"/>
+    <!-- Cardinal ticks -->
+    <group>
+        <path android:fillColor="#9FB3C8" android:pathData="M252,56h8v28h-8z"/>
+        <path android:fillColor="#9FB3C8" android:pathData="M252,428h8v28h-8z"/>
+        <path android:fillColor="#9FB3C8" android:pathData="M56,252h28v8h-28z"/>
+        <path android:fillColor="#9FB3C8" android:pathData="M428,252h28v8h-28z"/>
+    </group>
+    <!-- Minor ticks -->
+    <group android:pivotX="256" android:pivotY="256">
+        <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        <path android:fillColor="#415469" android:pathData="M254,432h4v16h-4z" android:rotation="180"/>
+        <path android:fillColor="#415469" android:pathData="M64,254h16v4h-16z" android:rotation="90"/>
+        <path android:fillColor="#415469" android:pathData="M432,254h16v4h-16z" android:rotation="270"/>
+        <!-- Duplicate around circle -->
+        <group android:rotation="30" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="60" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="120" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="150" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="210" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="240" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="300" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+        <group android:rotation="330" android:pivotX="256" android:pivotY="256">
+            <path android:fillColor="#415469" android:pathData="M254,64h4v16h-4z"/>
+        </group>
+    </group>
+    <!-- N E S W labels -->
+    <group android:pivotX="256" android:pivotY="256">
+        <path android:fillColor="#FFFFFF" android:pathData="M250,120h12v60h-12z"/>
+        <path android:fillColor="#FFFFFF" android:pathData="M372,250h60v12h-60z"/>
+        <path android:fillColor="#FFFFFF" android:pathData="M250,332h12v60h-12z"/>
+        <path android:fillColor="#FFFFFF" android:pathData="M80,250h60v12h-60z"/>
+    </group>
+    <!-- Center hub -->
+    <path android:fillColor="#0EA5E9" android:pathData="M256,236a20,20 0 1,0 0,40a20,20 0 1,0 0,-40z"/>
+</vector>
